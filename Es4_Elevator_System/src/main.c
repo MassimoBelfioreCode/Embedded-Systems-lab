@@ -17,14 +17,14 @@ enum{
 	MOVE
 };
 
-int state = IDLE;
-int curr_floor = 0;
-int dest_floor = 2;
-int flashing_counter = 0;
-int tick_counter = 0;
+volatile int state = IDLE;
+volatile int curr_floor = 0;
+volatile int dest_floor = 2;
+volatile int flashing_counter = 0;
+volatile int tick_counter = 0;
 
-int wait_time = 0;
-int elevator_speed = 0;
+volatile int wait_time = 0;
+volatile int elevator_speed = 0;
 
 void setup(){
 
@@ -249,7 +249,7 @@ int main(int argc, char **argv){
 
 		elevator_speed = (speed / 2) / 0.125;
 
-		//print_floor(s);
+		print_floor(s);
 
 	}
 
