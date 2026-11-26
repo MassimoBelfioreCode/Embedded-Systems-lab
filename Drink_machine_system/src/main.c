@@ -17,6 +17,7 @@ enum drink{
 
 enum drink drinks[3] = {AL, AG, br};
 
+
 enum{
 	IDLE, SETUP, EROG, STOP_EROG
 };
