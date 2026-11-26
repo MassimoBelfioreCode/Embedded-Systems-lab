@@ -18,8 +18,8 @@ enum{
 	IDLE, OPENING, CLOSING, WAITING
 };
 
-int timeout = 0, waiting_time = 0;
-int state = IDLE;
+volatile int timeout = 0, waiting_time = 0;
+volatile int state = IDLE;
 
 
 void print_state(int);
