@@ -21,10 +21,10 @@ enum{
 	IDLE, SETUP, EROG, STOP_EROG
 };
 
+char str[DIM];
 
 volatile int state = IDLE;
-int selected_drink = -1;
-char str[DIM];
+volatile int selected_drink = -1;
 
 volatile float level = 0;
 volatile float C = 0;
