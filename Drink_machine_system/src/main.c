@@ -16,15 +16,15 @@ enum drink{
 };
 
 enum drink drinks[3] = {AL, AG, br};
-char str[DIM];
 
 enum{
 	IDLE, SETUP, EROG, STOP_EROG
 };
 
 
-int state = IDLE;
+volatile int state = IDLE;
 int selected_drink = -1;
+char str[DIM];
 
 volatile float level = 0;
 volatile float C = 0;
