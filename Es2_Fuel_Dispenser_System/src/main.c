@@ -26,9 +26,12 @@ enum {
 	AMNT, CNTEUR
 };
 
-int amount = 0, time = 0;
+volatile int amount = 0;
+volatile int state = SEL;
+
+int time = 0;
 float price_count = 0.0;
-int state = SEL;
+
 
 void print(int, int, char *);
 
